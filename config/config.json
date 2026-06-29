@@ -1,0 +1,29 @@
+{
+    "project_name": "Enterprise Batch Processing & Production Support Simulator",
+
+    "input_folder": "data/input",
+    "processed_folder": "data/processed",
+    "rejected_folder": "data/rejected",
+    "archive_folder": "data/archive",
+    "report_folder": "reports",
+    "log_folder": "logs",
+
+    "allowed_transaction_types": [
+        "CREDIT",
+        "DEBIT"
+    ],
+
+    "allowed_status": [
+        "SUCCESS",
+        "FAILED"
+    ],
+
+    "batch_name": "Customer Transaction Batch",
+
+    "db_host": "localhost",
+    "db_port": 3306,
+    "db_user": "root",
+    "db_password": "Root@123",
+    "db_name": "support_monitoring"
+
+}
